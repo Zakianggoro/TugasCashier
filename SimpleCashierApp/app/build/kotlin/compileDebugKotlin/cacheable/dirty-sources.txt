@@ -1,0 +1,13 @@
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\model\CartItem.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\ui\component\ProductCard.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\ui\theme\Theme.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\ui\component\CartItemRow.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\data\DummyProductData.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\model\CashierUiState.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\ui\theme\Type.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\ui\theme\Color.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\ui\component\SummarySection.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\viewmodel\CashierViewModel.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\ui\screen\CashierScreen.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\model\Product.kt
+D:\zaki-code-library\SimpleCashierApp\app\src\main\java\com\example\simplecashierapp\MainActivity.kt
